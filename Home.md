@@ -4,4 +4,4 @@
 ***
 
 
-![logo](https://avatars3.githubusercontent.com/u/4751033?v=3&s=460)
+![logo](https://github.com/terre-virtuelle/RA-NaVisu/blob/master/RaNavisu/Images/Logo-RA-NaVisu.png)
